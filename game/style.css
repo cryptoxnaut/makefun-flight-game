@@ -1,0 +1,25 @@
+/* Lantern Runway page shell: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #10142e; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffe9bd;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 520px at 50% 88%, rgba(255, 132, 64, .28), transparent 62%),
+    linear-gradient(180deg, #0b1030 0%, #1c2450 58%, #3a2a55 100%);
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); padding: 0; }
+#game {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1c2450;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback { display: none; padding: 16px 20px; font-size: 17px; line-height: 1.45; }
+.no-canvas #fallback { display: block; }
